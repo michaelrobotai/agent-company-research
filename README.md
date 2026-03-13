@@ -124,3 +124,4 @@ git diff --cached
 You now have a clean, self‑contained package ready for GitHub.
 
 # agent-company-research
+# agent-company-research
