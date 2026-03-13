@@ -1,0 +1,6 @@
+# Add Python dependencies here, one per line.
+# Example:
+# requests==2.32.3
+requests==2.32.3
+openai==1.59.3
+python-docx==1.1.2

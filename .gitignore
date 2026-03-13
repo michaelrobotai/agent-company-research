@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+
+# Local settings containing API keys
+CompanyResearchSettings.rtf
+SecretKeyCopy.rtf
+
+# Generated reports (kept local)
+company_research/
+~$*.docx
+
+
